@@ -1,0 +1,88 @@
+{
+  "slug": "2026-xixi",
+  "title": "2026初冬·西溪小行",
+  "date": "2026-12-20",
+  "location": "杭州市西溪湿地公园",
+  "text": "云在青天水在瓶",
+  "status": "published",
+  "recordId": "reczz28oqIbcgbl4",
+  "assetFolder": "xixi",
+  "extension": "jpg",
+  "coverId": "01",
+  "coverCaption": "杭州 · 西溪湿地",
+  "endText": "云在青天水在瓶",
+  "photos": [
+    {
+      "id": "01",
+      "originalName": "e580f081399fb9f1c129ab3f6b3d70e9.jpg",
+      "alt": "拱桥与水中倒影",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "02",
+      "originalName": "310383a28309702f9d5972f9fca58c69.jpg",
+      "alt": "晚霞下停在草地上的车",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "03",
+      "originalName": "f495398b504ef45c41c5e000387a2ccd.jpg",
+      "alt": "水岸栈道和秋树倒影",
+      "width": 1440,
+      "height": 1158,
+      "collage": false
+    },
+    {
+      "id": "04",
+      "originalName": "17f9c8f5b105f00e97cf50611c035906.jpg",
+      "alt": "湖中的小岛与远岸",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "05",
+      "originalName": "1845a76ee7fe1268bd0ac9791eddd9af.jpg",
+      "alt": "临水的人影与对岸小屋",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "06",
+      "originalName": "8e9efe6972bb4d07a87b612ca3eb2110.jpg",
+      "alt": "树下的湖面与水草",
+      "width": 1440,
+      "height": 1158,
+      "collage": false
+    },
+    {
+      "id": "07",
+      "originalName": "d5c872bc25c664db595732c0305d8e7d.jpg",
+      "alt": "夕照中的树影与溪水",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "08",
+      "originalName": "57d9cf54f58b24601eeb9f69ebfd719f.jpg",
+      "alt": "水面上交错的枝影",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "09",
+      "originalName": "13e06b35c9117428d28ea7669a086f28.jpg",
+      "alt": "枝叶间的日光与水湾",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    }
+  ]
+}

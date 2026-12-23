@@ -1,0 +1,64 @@
+{
+  "slug": "2026-nanjing-golden",
+  "title": "2026金秋·南京之秋",
+  "date": "2026-11-29",
+  "location": "南京大学鼓楼校区&玄武湖",
+  "text": "鎏金",
+  "status": "published",
+  "recordId": "reczz28oqErELf3Y",
+  "assetFolder": "nanjing-golden",
+  "extension": "jpg",
+  "coverId": "01",
+  "coverCaption": "南京 · 鼓楼与玄武湖",
+  "endText": "鎏金",
+  "photos": [
+    {
+      "id": "01",
+      "originalName": "1fa69c445265e4e18e7ec43dbd9624a4.jpg",
+      "alt": "金色桥灯映在玄武湖上",
+      "width": 1440,
+      "height": 1158,
+      "collage": false
+    },
+    {
+      "id": "02",
+      "originalName": "8c67d27b4603beb471bfbac33e153c0d.jpg",
+      "alt": "暮色中的紫峰大厦与湖上小船",
+      "width": 1440,
+      "height": 2025,
+      "collage": false
+    },
+    {
+      "id": "03",
+      "originalName": "9bd69560c835fe2a56463bd709f18b3e.jpg",
+      "alt": "夜空下的高楼剪影",
+      "width": 1440,
+      "height": 1159,
+      "collage": false
+    },
+    {
+      "id": "04",
+      "originalName": "e199fe9f712617154bbf3039fe4fae7f.jpg",
+      "alt": "楼前金黄的银杏树",
+      "width": 1920,
+      "height": 2560,
+      "collage": false
+    },
+    {
+      "id": "05",
+      "originalName": "d4440e00503e4c29adb70d6da41e1385.jpg",
+      "alt": "银杏落叶上的人影",
+      "width": 1440,
+      "height": 1920,
+      "collage": false
+    },
+    {
+      "id": "06",
+      "originalName": "1747484f3a7ba127ad7a97741f47e708.jpg",
+      "alt": "林荫道上手里的一片银杏叶",
+      "width": 1440,
+      "height": 1920,
+      "collage": false
+    }
+  ]
+}

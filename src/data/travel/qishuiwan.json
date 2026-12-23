@@ -1,0 +1,88 @@
+{
+  "slug": "2026-qishuiwan",
+  "title": "2026国庆·海南自驾",
+  "date": "2026-09-30",
+  "location": "海南省文昌市·淇水湾",
+  "text": "世界尽头与冷酷仙境",
+  "status": "published",
+  "recordId": "reczz28oqCARqJC3",
+  "assetFolder": "qishuiwan",
+  "extension": "jpg",
+  "coverId": "01",
+  "coverCaption": "文昌 · 淇水湾",
+  "endText": "世界尽头与冷酷仙境",
+  "photos": [
+    {
+      "id": "01",
+      "originalName": "07636c018fe916f15a7c4de4b3575346.jpg",
+      "alt": "晚霞下的海湾与礁石",
+      "width": 1440,
+      "height": 1920,
+      "collage": false
+    },
+    {
+      "id": "02",
+      "originalName": "40d651baf52049ad0b395b1fd00aee96.jpg",
+      "alt": "暮色里的沙滩和海浪",
+      "width": 1440,
+      "height": 2024,
+      "collage": false
+    },
+    {
+      "id": "03",
+      "originalName": "d228ead5c23be0e7aed4c66390fc98c4.jpg",
+      "alt": "云隙中的落日与岸边人影",
+      "width": 1440,
+      "height": 1920,
+      "collage": false
+    },
+    {
+      "id": "04",
+      "originalName": "55c2b9668cabfe7ee8dee7a6cb475e8c.jpg",
+      "alt": "青蓝夜色中的礁石滩",
+      "width": 1440,
+      "height": 1920,
+      "collage": false
+    },
+    {
+      "id": "05",
+      "originalName": "1e6fcf93443d272463f304965d20daef.jpg",
+      "alt": "海边举起灯光的人",
+      "width": 1440,
+      "height": 1080,
+      "collage": false
+    },
+    {
+      "id": "06",
+      "originalName": "aee4ae718c0f7cbd2d114506f43a4859.jpg",
+      "alt": "蓝色海面与远处的光束",
+      "width": 1440,
+      "height": 1080,
+      "collage": false
+    },
+    {
+      "id": "07",
+      "originalName": "f9364e2234d147af8284c36a8ce1e153.jpg",
+      "alt": "暗云间的一线亮光",
+      "width": 1440,
+      "height": 1080,
+      "collage": false
+    },
+    {
+      "id": "08",
+      "originalName": "78d9f8736ff92dbfc41f72be78bea203.jpg",
+      "alt": "夜空中的彩色云带",
+      "width": 1440,
+      "height": 1080,
+      "collage": false
+    },
+    {
+      "id": "09",
+      "originalName": "43d1739b9d50af6d3b55ec7194f044c3.jpg",
+      "alt": "海面上方晕开的彩光",
+      "width": 1440,
+      "height": 1080,
+      "collage": false
+    }
+  ]
+}
