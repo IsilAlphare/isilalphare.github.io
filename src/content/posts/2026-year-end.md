@@ -20,7 +20,7 @@ slug: 2026-year-end
 
 下午坐在工位上等测试反馈，刷到字节圈里的一条帖子。发帖人提议，把下面这段话发给自己常用的 Agent。
 
-![字节圈里的年末信提议](/article-media/2026-year-end/letter-prompt.png)
+![字节圈里的年末信提议](/article-media/2026-year-end/letter-prompt.png?v=0a0fffa660)
 
 > 2026 年快要结束了，请给我写一封信吧。
 >
